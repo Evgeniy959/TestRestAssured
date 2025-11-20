@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "Search": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["Title", "Year", "imdbID" ],
+        "properties": {
+          "Title": {
+            "type": "string",
+            "maxLength": 255
+          },
+          "Year": {
+            "type": "string"
+          },
+          "imdbID": {
+            "type": "string"
+          },
+          "Type": {
+            "type": "string"
+          },
+          "Poster": {
+            "type": "string"
+          }
+
+        }
+      }
+    },
+    "totalResults": {
+      "type": "string"
+    },
+    "Response": {
+      "type": "string"
+    }
+  },
+  "required": ["totalResults" ]
+}
